@@ -130,11 +130,11 @@ authorized for.
 
 ### What is not exposed over MCP
 
-Native Atlas/TPS engine administration — memory-bank destruction, domain administration,
+Native engine administration — memory-bank destruction, domain administration,
 agent lifecycle management — is **not** part of the developer MCP catalogue. Those
 operations are gated on an internal administrative capability. Atlas capability reaches
 developers through supported, scoped tools, not raw engine administration. See the
-[API reference](../api-reference.md#why-the-metistps-family-is-not-a-developer-api).
+[API reference](../api-reference.md#why-the-internal-infrastructure-tier-is-not-a-developer-api).
 
 ---
 

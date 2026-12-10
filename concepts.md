@@ -21,7 +21,7 @@ Atlas is reached through **supported, scoped interfaces** — the developer API 
 MCP tool catalogue — not through direct engine access. Raw engine administration
 (memory-bank destruction, domain administration, agent lifecycle) is an internal
 administrative surface and is not part of the developer API. See
-[the API reference](./api-reference.md#why-the-metistps-family-is-not-a-developer-api).
+[the API reference](./api-reference.md#why-the-internal-infrastructure-tier-is-not-a-developer-api).
 
 Atlas internals — algorithms, storage design, native implementation — are proprietary
 and deliberately not documented here. You do not need them to build against it.

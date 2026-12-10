@@ -109,12 +109,8 @@ Real response (truncated):
 
 ```json
 {
-  "access_mode": "internal",
-  "access_overlays": [
-    { "kind": "verified_titanvx_domain",
-      "profile_key": "titanvx_internal_product_access_v1",
-      "version": 1 }
-  ]
+  "access_mode": "free",
+  "access_overlays": []
 }
 ```
 
